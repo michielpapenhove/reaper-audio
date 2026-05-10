@@ -38,9 +38,6 @@ The skill emphasizes safe, inspectable changes: check project state first, avoid
 - `references/rs5k_sampler_rack.md`  
   REAPER-native sampler rack conventions using RS5K voice tracks, folder buses, MIDI routing, and a dedicated drum MIDI track.
 
-- `agents/openai.yaml`  
-  Optional agent metadata describing the display name, short description, and default prompt for this skill.
-
 ## Typical workflow
 
 1. Check whether a live REAPER instance is reachable.
